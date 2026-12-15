@@ -1,15 +1,17 @@
-### Hi there 👋
+Hi there 👋
 
-I'm a developer focused on **Python automation, data pipelines, and industrial monitoring systems**. I enjoy turning raw operational and system data into clean, actionable insights.
+I'm an automation engineer working with PLC, SCADA and industrial data. I build and commission control logic on live machines, and I'm learning to turn plant data into useful insights with Python and SQL.
 
-#### 🛠️ Tech Stack & Tools
-- **Languages:** Python, C, SQL
-- **Data & Analytics:** Pandas, Jupyter Notebook, ETL Pipelines
-- **Focus Areas:** Industrial Telemetry, Log Analysis, Predictive Modeling
+🛠️ Tech Stack & Tools
 
-#### 📌 Featured Work
-- **[industrial_monitoring](https://github.com)** – Automated telemetry and reporting workflows for industrial environments.
-- **[py_log_fileanalyzer](https://github.com)** – Fast log parsing and anomaly detection utility.
-- **[churning_analyzer](https://github.com)** – Data-driven customer retention and churn prediction.
+• Languages: Python, SQL, JavaScript
+• PLC & SCADA: Omron CJ2 (CX-Programmer), Pro-face Blue Open Studio, VBScript
+• Data & Analytics: Pandas, NumPy, Scikit-learn, SQL batch logging
+• Embedded & IoT: ESP32, Arduino, Flask
 
-📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/profile/view?id=ADoAAEEQQpsBK4FDKJQ3xkVLFnenDok31CBqAj8&trk=nav_responsive_tab_profile_pic) | [Email](mailto:roshan.s.parab66@gmail.com)
+📌 Featured Work
+
+• Transportation Analytics Case Study: Ridership forecasting, congestion prediction and anomaly detection in Python. View my projects
+• Smart Door Lock with Face Recognition: ESP32-CAM and a Flask backend for face recognition. View my projects
+
+📫 Connect with me: LinkedIn : https://www.linkedin.com/profile/view?id=ADoAAEEQQpsBK4FDKJQ3xkVLFnenDok31CBqAj8&trk=nav_responsive_tab_profile_pic | Email :roshan.s.parab66@gmail.com 
