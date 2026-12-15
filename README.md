@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there 👋
 
-<!--
-**roshhhhh07/roshhhhh07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer focused on **Python automation, data pipelines, and industrial monitoring systems**. I enjoy turning raw operational and system data into clean, actionable insights.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack & Tools
+- **Languages:** Python, C, SQL
+- **Data & Analytics:** Pandas, Jupyter Notebook, ETL Pipelines
+- **Focus Areas:** Industrial Telemetry, Log Analysis, Predictive Modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Featured Work
+- **[industrial_monitoring](https://github.com)** – Automated telemetry and reporting workflows for industrial environments.
+- **[py_log_fileanalyzer](https://github.com)** – Fast log parsing and anomaly detection utility.
+- **[churning_analyzer](https://github.com)** – Data-driven customer retention and churn prediction.
+
+📫 **Connect with me:** [LinkedIn](https://linkedin.com) | [Email](mailto:your.email@example.com)
