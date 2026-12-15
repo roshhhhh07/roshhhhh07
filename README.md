@@ -11,7 +11,10 @@ I'm an automation engineer working with PLC, SCADA and industrial data. I build 
 
 📌 Featured Work
 
-• Transportation Analytics Case Study: Ridership forecasting, congestion prediction and anomaly detection in Python. View my projects
-• Smart Door Lock with Face Recognition: ESP32-CAM and a Flask backend for face recognition. View my projects
+• GitHub · industrial_monitoring: Automated telemetry and reporting workflows for industrial environments.
+• GitHub · py_log_fileanalyzer: Fast log parsing and anomaly detection utility.
+• GitHub · churning_analyzer: Data-driven customer retention and churn prediction.
+• GitHub · Face_detection: Face recognition for the ESP32-based smart door lock.
+• GitHub · self-balanbcing-robot: Self-balancing robot using an MPU6050 IMU and PID control.
 
-📫 Connect with me: LinkedIn : https://www.linkedin.com/profile/view?id=ADoAAEEQQpsBK4FDKJQ3xkVLFnenDok31CBqAj8&trk=nav_responsive_tab_profile_pic | Email :roshan.s.parab66@gmail.com 
+📫 Connect with me: GitHub | LinkedIn | Email
